@@ -1,4 +1,4 @@
-DAY 1 - Notes and Details:
+DAY 2 - Notes and Details:
 
 Today was a very fun-filled second day as it marked our last day of skill-building before starting with our project work in a full-fledged manner. Today started off with watching a documentary of a famous maker and how they used costumes to detect surroundings. The session then progressed into learning about the basics of 3D printing and laser cutting. We then used FreeCAD to create a pendant with our names and then accordingly also used Bambu Lab to make a 2D version of that which will go for laser cutting. It was a really interesting session which helped us understand how we should go about our own group projects.
 
