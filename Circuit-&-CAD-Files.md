@@ -1,14 +1,10 @@
 ## 🔗 Block and Circuit Diagram
 
-> _Add your circuit diagram and system architecture here._  
-> _Add the URL of the page created in CirkitDesigner or other similar tool that was used to generate the circuit diagram._  
-> _Upload your image in the repo (SVG and PNG) and embed it:_  
+<img width="1563" height="1006" alt="circuit_diagram_16_pads" src="https://github.com/user-attachments/assets/8e852755-2153-4c62-bfc7-00acbf947d09" />
+<img width="668" height="349" alt="Circuit_Diagram_One_Pad" src="https://github.com/user-attachments/assets/84dfa6c4-a97a-4e9f-894a-127a7d95cdae" />
+<img width="1074" height="1504" alt="Circuit_Diagram_RGB Rings" src="https://github.com/user-attachments/assets/dda41df7-f989-4696-9afd-a8cf25d983b8" />
 
 ---
 
 ## 🧩 CAD Files
 
-> _Include links to your 3D designs or mechanical models_  
-> _Add the source CAD files - Fusion360, FreeCAD etc._  
-> _Example: `/CAD/cad-model_01.stl`_  
----
