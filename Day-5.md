@@ -1,6 +1,14 @@
-## DAY 5
+Day 5 - Notes & Details:
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+To me, the fifth day of the residency felt like a day of two very distinct halves — an inspiring, story-driven morning that set the right energy, followed by an afternoon of focused execution that brought us genuinely close to a working product for the first time.
+
+The first block ran until 11:30 and was honestly one of the more memorable parts of the entire residency. We started with the story of the M19 project — an initiative by the Makers Asylum team where they manufactured 10,000 face shields during the pandemic, which was a powerful reminder of what rapid prototyping can look like when the stakes are real and the urgency is genuine. That was followed by a storytelling and pitching session led by Richa mam, where we explored how to communicate ideas in a way that actually captures people's attention. It was not just about having a good project but about being able to make someone else feel why it matters — something we will need when we present Project Vector.
+
+11:30 marked the start of our hands-on work and we picked up right where Day 4 left off, continuing the soldering of the piezo electric sensors onto the PCB board until lunch. Post lunch was arguably the most satisfying moment of the entire week — we ran final component tests and both the piezo sensors and the WS2812B LED rings responded correctly and consistently, which confirmed that our circuits and soldering from the previous two days had held up. Seeing the LED ring light up and the piezo register a clean hit reading on the serial monitor was a genuine milestone.
+<img width="899" height="1599" alt="WhatsApp Image 2026-06-24 at 21 34 41" src="https://github.com/user-attachments/assets/1cf8c93a-328e-4bab-82a1-75104aa28af7" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-06-24 yat 21 34 40" src="https://github.com/user-attachments/assets/3c213e3f-2317-4040-8b6f-2f5a70aea661" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-06-24 at 21 34 40" src="https://github.com/user-attachments/assets/ff7183a3-c54a-468d-8420-8630da77af1d" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-06-24 at 21 34 04" src="https://github.com/user-attachments/assets/9cb3f7cb-841f-4ece-a077-208366606590" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-06-24 at 21 34 00" src="https://github.com/user-attachments/assets/22cbd894-44fd-4afa-af86-3ff1e66eb46c" />
+
+Assembly, however, proved to be trickier than expected. Wire management became the primary obstacle — the volume of wires across 12 pads created routing and spacing challenges that we were not fully able to resolve within today's session. We have flagged this with Dakshat sir and plan to work through the assembly with his guidance tomorrow, which we are confident will get the full system together and functional for a final test run.
