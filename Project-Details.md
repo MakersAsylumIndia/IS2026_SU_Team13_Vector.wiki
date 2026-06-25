@@ -19,5 +19,5 @@ Looking ahead, the immediate goal is to add a small display that shows live sess
 ___
 
 ## TLDR
-A wall-mounted smart tennis training system that lights up target pads, detects your hits in real time, and scores your accuracy and speed. A wall-mounted smart tennis training system that lights up target pads, detects your hits in real time, and scores your accuracy and speed.
+A wall-mounted smart tennis training system that lights up target pads, detects your hits in real time, and scores your accuracy and speed.
 ___
